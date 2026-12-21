@@ -15,10 +15,6 @@
 
 ---
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
 ### 👨‍💻 About me
 
 - 🛍️ **Freelance Shopify & Shopify Plus developer** near Hamburg, Germany
@@ -27,23 +23,16 @@
 - ✍️ Writing practical guides on **[my Shopify blog](https://saadullahsajid.com/en/blog/)** (English & Deutsch)
 - ⚡ 6+ years building apps, checkouts and storefronts that sell
 
-</td>
-<td width="45%" valign="top">
-
 ### 🛠️ What I build
 
-| | |
-|---|---|
-| 🧩 | Custom Shopify apps |
-| 💳 | Checkout Extensions & Functions |
-| 🏪 | POS UI extensions |
-| ⚡ | Headless / Hydrogen stores |
-| 🚀 | Speed & Core Web Vitals |
-| 🔄 | Migrations & integrations |
-
-</td>
-</tr>
-</table>
+<p>
+  <img src="https://img.shields.io/badge/🧩_Custom_Shopify_apps-161616?style=for-the-badge" alt="Custom Shopify apps">
+  <img src="https://img.shields.io/badge/💳_Checkout_Extensions_%26_Functions-161616?style=for-the-badge" alt="Checkout Extensions and Functions">
+  <img src="https://img.shields.io/badge/🏪_POS_UI_extensions-161616?style=for-the-badge" alt="POS UI extensions">
+  <img src="https://img.shields.io/badge/⚡_Headless_%2F_Hydrogen-161616?style=for-the-badge" alt="Headless and Hydrogen">
+  <img src="https://img.shields.io/badge/🚀_Speed_%26_Core_Web_Vitals-161616?style=for-the-badge" alt="Speed and Core Web Vitals">
+  <img src="https://img.shields.io/badge/🔄_Migrations_%26_integrations-161616?style=for-the-badge" alt="Migrations and integrations">
+</p>
 
 ### 🧰 Tech stack
 
@@ -72,9 +61,6 @@
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=saadullahsajid&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ff2d20&icon_color=ff2d20&text_color=f4f2ee&rank_icon=github&count_private=true" alt="GitHub stats">
   <img height="165" src="https://streak-stats.demolab.com?user=saadullahsajid&hide_border=true&background=0d0d0d&ring=ff2d20&fire=ff2d20&currStrkNum=f4f2ee&sideNums=f4f2ee&currStrkLabel=ff2d20&sideLabels=b9b5ae&dates=b9b5ae&stroke=333333" alt="GitHub streak">
-</p>
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=saadullahsajid&bg_color=0d0d0d&color=f4f2ee&line=ff2d20&point=ffffff&area=true&area_color=ff2d20&hide_border=true&radius=12" alt="Contribution graph">
 </p>
 
 ---
