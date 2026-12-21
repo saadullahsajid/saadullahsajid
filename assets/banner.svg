@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <style>
+    .bg { fill: #0d0d0d; }
+    .big { font: 900 96px Anton, Impact, 'Arial Narrow Bold', 'Arial Black', sans-serif; fill: #f4f2ee; letter-spacing: 1px; }
+    .out { fill: none; stroke: #f4f2ee; stroke-width: 2; }
+    .red { fill: #ff2d20; }
+    .kick { font: 700 18px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #ff2d20; letter-spacing: 4px; }
+    .sub { font: 600 22px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #b9b5ae; }
+    .tape { font: 900 26px Anton, Impact, 'Arial Black', sans-serif; fill: #0d0d0d; letter-spacing: 1px; }
+    .l1 { animation: up .9s cubic-bezier(.2,.8,.2,1) both .1s; }
+    .l2 { animation: up .9s cubic-bezier(.2,.8,.2,1) both .25s; }
+    .l3 { animation: up .9s cubic-bezier(.2,.8,.2,1) both .4s; }
+    .fade { animation: fade 1s ease both .8s; }
+    .run { animation: run 18s linear infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 1010px 120px; }
+    .dot { animation: blink 1.6s ease-in-out infinite; }
+    @keyframes up { from { transform: translateY(110px); opacity: 0; } to { transform: none; opacity: 1; } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes run { from { transform: translateX(0); } to { transform: translateX(-1170px); } }
+    @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  </style>
+  <rect class="bg" width="1200" height="340" rx="22"/>
+  <defs>
+    <radialGradient id="g" cx="85%" cy="30%" r="45%"><stop offset="0" stop-color="#ff2d20" stop-opacity=".35"/><stop offset="1" stop-color="#ff2d20" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="1200" height="340" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="340" fill="url(#g)"/>
+    <circle class="red pulse" cx="1010" cy="120" r="78"/>
+    <text x="1010" y="138" text-anchor="middle" font-family="Anton, Impact, 'Arial Black', sans-serif" font-weight="900" font-size="54" fill="#0d0d0d">S.</text>
+    <text class="kick fade" x="56" y="58">SHOPIFY · SHOPIFY PLUS · FULL-STACK</text>
+    <g><text class="big l1" x="52" y="150">SAAD ULLAH</text></g>
+    <g><text class="big l2 red" x="52" y="238">SAJID<tspan fill="#f4f2ee">.</tspan></text></g>
+    <text class="sub fade" x="380" y="232"><tspan class="dot" fill="#1fd26a">●</tspan> Available for freelance · near Hamburg, Germany · EU &amp; USA</text>
+    <g transform="rotate(-2 600 300)">
+      <rect x="-40" y="276" width="1280" height="44" class="red"/>
+      <g class="run">
+        <text class="tape" x="0" y="308">CUSTOM APPS ✱ CHECKOUT EXTENSIONS ✱ SHOPIFY FUNCTIONS ✱ POS EXTENSIONS ✱ HEADLESS ✱ GSAP ✱ CUSTOM APPS ✱ CHECKOUT EXTENSIONS ✱ SHOPIFY FUNCTIONS ✱ POS EXTENSIONS ✱ HEADLESS ✱ GSAP ✱ CUSTOM APPS ✱ CHECKOUT EXTENSIONS ✱</text>
+      </g>
+    </g>
+  </g>
+</svg>
