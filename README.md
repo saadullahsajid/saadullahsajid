@@ -46,6 +46,23 @@
   <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,remix,vue,nuxtjs,graphql,threejs,tailwind,sass,firebase,mongodb,git,vercel,figma&perline=8" alt="Skills">
 </p>
 
+### 🧪 Open source
+
+**[shopify-agentic-readiness](https://github.com/saadullahsajid/shopify-agentic-readiness)**: a free CLI that checks if a Shopify store is ready to sell inside ChatGPT, Copilot and Gemini. One command, no API key.
+
+```bash
+npx shopify-agentic-readiness your-store.com
+```
+
+<p align="center">
+  <a href="https://github.com/saadullahsajid/shopify-agentic-readiness"><img src="https://raw.githubusercontent.com/saadullahsajid/shopify-agentic-readiness/main/assets/demo.svg" width="640" alt="shopify-agentic-readiness terminal demo"></a>
+</p>
+<p align="center">
+  <a href="https://www.npmjs.com/package/shopify-agentic-readiness"><img src="https://img.shields.io/npm/v/shopify-agentic-readiness?color=cb3837&logo=npm" alt="npm version"></a>
+  <a href="https://github.com/saadullahsajid/shopify-agentic-readiness/actions/workflows/test.yml"><img src="https://github.com/saadullahsajid/shopify-agentic-readiness/actions/workflows/test.yml/badge.svg" alt="Tests"></a>
+  <a href="https://github.com/saadullahsajid/shopify-agentic-readiness/stargazers"><img src="https://img.shields.io/github/stars/saadullahsajid/shopify-agentic-readiness?style=flat&color=ff2d20&logo=github" alt="Stars"></a>
+</p>
+
 ### 📚 Latest articles
 
 <!-- BLOG-POST-LIST:START -->
