@@ -66,11 +66,11 @@ npx shopify-agentic-readiness your-store.com
 ### 📚 Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Shopify App Security Deadlines January 2027: What Breaks and How to Fix It](https://saadullahsajid.com/en/blog/shopify-app-security-deadlines-january-2027/)
+- [Shopify&#39;s AI Can Build Apps Now. Do You Still Need a Developer? An Honest Guide to Sidekick Apps](https://saadullahsajid.com/en/blog/shopify-sidekick-custom-apps-developer/)
 - [Can People Buy From Your Shopify Store Inside ChatGPT? The Agentic Commerce Checklist for Merchants and Developers](https://saadullahsajid.com/en/blog/shopify-agentic-commerce-chatgpt-checklist/)
 - [Shopify POS Camera API: Build an Extension That Photographs Returns and Attaches Them to the Order](https://saadullahsajid.com/en/blog/shopify-pos-camera-api-extension/)
 - [Shopify App Suddenly Returning 401 or 403? Expiring Offline Access Tokens Explained &lpar;Fix Before January 1, 2027&rpar;](https://saadullahsajid.com/en/blog/shopify-expiring-offline-access-tokens-fix/)
-- [Shopify Metafields and Metaobjects — Show Custom Product Specs Without an App](https://saadullahsajid.com/en/blog/shopify-metafields-metaobjects-product-specs/)
-- [Shopware to Shopify Migration — A Practical Checklist for Products, Customers, Orders and SEO](https://saadullahsajid.com/en/blog/shopware-to-shopify-migration/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://saadullahsajid.com/en/blog/">→ All articles</a></p>
