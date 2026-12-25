@@ -66,11 +66,11 @@ npx shopify-agentic-readiness your-store.com
 ### 📚 Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Shopify Shell Explained: What AI Agents Can Build, What They Can&#39;t Yet, and Why Developers Shouldn&#39;t Panic](https://saadullahsajid.com/en/blog/shopify-shell-ai-agents-guide/)
+- [After Christmas on Shopify: Turn Gift Cards, Returns and First-Time Buyers into Repeat Customers](https://saadullahsajid.com/en/blog/shopify-after-christmas-gift-cards-returns-repeat-customers/)
 - [Shopify App Security Deadlines January 2027: What Breaks and How to Fix It](https://saadullahsajid.com/en/blog/shopify-app-security-deadlines-january-2027/)
 - [Shopify&#39;s AI Can Build Apps Now. Do You Still Need a Developer? An Honest Guide to Sidekick Apps](https://saadullahsajid.com/en/blog/shopify-sidekick-custom-apps-developer/)
 - [Can People Buy From Your Shopify Store Inside ChatGPT? The Agentic Commerce Checklist for Merchants and Developers](https://saadullahsajid.com/en/blog/shopify-agentic-commerce-chatgpt-checklist/)
-- [Shopify POS Camera API: Build an Extension That Photographs Returns and Attaches Them to the Order](https://saadullahsajid.com/en/blog/shopify-pos-camera-api-extension/)
-- [Shopify App Suddenly Returning 401 or 403? Expiring Offline Access Tokens Explained &lpar;Fix Before January 1, 2027&rpar;](https://saadullahsajid.com/en/blog/shopify-expiring-offline-access-tokens-fix/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://saadullahsajid.com/en/blog/">→ All articles</a></p>
